@@ -9,3 +9,22 @@ logo = "assets/logo.svg"
 shloka = "सर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशी ।\nनवद्वारे पुरे देही नैव कुर्वन्न कारयन् ॥"
 shloka_meaning = "Master of itself, the embodied one rests at ease in the city of nine gates."
 shloka_source = "Bhagavad Gītā 5.13"
+
+# the home page (scripts/build-site.py): the pitch and three ideas
+lead = "Every port your dev servers open, in one place."
+more = "pattan lists the ports your dev servers listen on, Docker's, and the tunnels that make them public, in the terminal. Enter opens one in the browser."
+
+[[ideas]]
+title = "Servers, Docker and tunnels"
+text = "One list of everything listening."
+icon = "layers"
+
+[[ideas]]
+title = "Enter opens it"
+text = "The page opens in your browser."
+icon = "bolt"
+
+[[ideas]]
+title = "The same keys everywhere"
+text = "Vim keys and Space as the leader, like every Vayu tool."
+icon = "keys"
