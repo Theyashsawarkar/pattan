@@ -28,3 +28,38 @@ icon = "bolt"
 title = "The same keys everywhere"
 text = "Vim keys and Space as the leader, like every Vayu tool."
 icon = "keys"
+
+# the tour on the home page (made by ~/dotfiles/tour: make.sh pattan /home/yash/.cache/vayu-tours/wt-pub/pattan); times in seconds
+[tour]
+len = 43
+label = "A 43 second tour of pattan: your dev servers, answering, everything listening, find one, stop one"
+
+[[tour.chapters]]
+t = 0
+name = "pattan"
+keys = []
+
+[[tour.chapters]]
+t = 17.2
+name = "Your dev servers, answering"
+keys = ["j", "k"]
+
+[[tour.chapters]]
+t = 21.6
+name = "Everything listening"
+keys = ["Tab"]
+
+[[tour.chapters]]
+t = 26.0
+name = "Find one"
+keys = ["/"]
+
+[[tour.chapters]]
+t = 31.0
+name = "Stop one"
+keys = ["d", "d"]
+
+[[tour.chapters]]
+t = 39.0
+name = "Install"
+keys = []
